@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Maryam Mahmoud
+# 👋 Hi, I'm Maryam Mahmoud.
 
 ### 💻 Aspiring Web Developer
 
