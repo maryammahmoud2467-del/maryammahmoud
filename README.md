@@ -43,8 +43,8 @@ My goal is to become a Front-End Web Developer by building real-world projects a
 
 ## 🌐 Connect with Me
 
-- 💼 LinkedIn: *(Add your LinkedIn profile here)*
-- 📧 Email: *(Add your email here)*
+- 💼 LinkedIn: https://www.linkedin.com/in/maryam-mahmoud-498b8541a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📧 Email: maryammahmoud2467@gmail.com
 
 ---
 
